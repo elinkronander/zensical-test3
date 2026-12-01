@@ -1,0 +1,16 @@
+docs/chapters/
+docs/assets/cards/
+docs/assets/images/cards/
+docs/*.md
+site/
+.github/
+*.md 
+mkdocs.yml
+requirements.txt
+scripts/
+references.bib
+overrides/*.html
+./README.md
+README.md
+CITATION.cff
+_data/metadata.yaml
